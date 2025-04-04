@@ -11,5 +11,8 @@ Important Links:
 Steps:
 1. Update the Google Sheet
 1. Add the image to site/[page]
+1. This will automatically pull the sheet data down
+
+To manually pull:
 1. Go to [Workflow](https://github.com/IDREsandbox/sandbox/actions/workflows/update.yml) and click Run Workflow see
 ![Run Workflow](https://github.com/user-attachments/assets/a54071de-258e-4b5c-b952-e2ac30ea75c8)
